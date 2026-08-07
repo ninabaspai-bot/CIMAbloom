@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: 'Quicksand', sans-serif;
+
+    background: #fff4fa;
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 40px;
+
+}
+
+
+
+.card {
+
+    background: white;
+
+    width: 520px;
+
+    padding: 35px;
+
+    border-radius: 30px;
+
+    box-shadow: 0 10px 30px rgba(255, 143, 199, 0.15);
+
+}
+
+
+
+h1 {
+
+    text-align: center;
+
+    color: #e85d9e;
+
+    font-weight: 700;
+
+}
+
+
+
+p {
+
+    color: #666;
+
+    line-height: 1.5;
+
+}
+
+
+
+label {
+
+    display: block;
+
+    margin-top: 18px;
+
+    margin-bottom: 6px;
+
+    font-weight: 600;
+
+    color: #555;
+
+}
+
+
+
+input {
+
+
+    width: 100%;
+
+    padding: 14px 18px;
+
+
+    border-radius: 20px;
+
+
+    border: 2px solid #ffd1e6;
+
+
+    font-family: 'Quicksand', sans-serif;
+
+    font-size: 15px;
+
+
+    outline: none;
+
+
+    transition: 0.3s;
+
+}
+
+
+
+input:focus {
+
+    border-color: #ff8fc7;
+
+    box-shadow: 0 0 10px rgba(255,143,199,0.25);
+
+}
+
+
+
+button {
+
+
+    width: 100%;
+
+
+    margin-top: 25px;
+
+
+    padding: 14px;
+
+
+    border-radius: 25px;
+
+
+    border: none;
+
+
+    background: #ff8fc7;
+
+
+    color: white;
+
+
+    font-family: 'Quicksand', sans-serif;
+
+
+    font-size: 16px;
+
+
+    font-weight: 700;
+
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+
+}
+
+
+
+button:hover {
+
+    background: #e85d9e;
+
+    transform: translateY(-2px);
+
+}
+
+
+
+
+.resultado {
+
+
+    background: #fff7fb;
+
+
+    border: 1px solid #ffd6e7;
+
+
+    border-radius: 20px;
+
+
+    padding: 18px;
+
+
+    margin-top: 15px;
+
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+
+
+}
+
+
+
+.resultado:hover {
+
+
+    background: #ffeaf4;
+
+
+    transform: translateY(-2px);
+
+
+}
+
+
+
+a {
+
+
+    color: #e85d9e;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+
+}
+
+
+
+a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+h2 {
+
+    color: #e85d9e;
+
+}
